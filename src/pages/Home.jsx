@@ -32,7 +32,7 @@ function SkillGroupCard({ group }) {
     >
       <div className="flex items-center gap-3">
         <Icon size={22} className="text-[#ff6a2a]" strokeWidth={2.4} />
-        <h3 className="text-[1.15rem] font-bold tracking-tight md:text-[1.3rem]">{group.title}</h3>
+        <h3 className="text-[1.15rem] font-bold tracking-tight text-[#f7f3ea] md:text-[1.3rem]">{group.title}</h3>
       </div>
 
       <div className="mt-5 flex flex-wrap gap-3">
@@ -43,7 +43,7 @@ function SkillGroupCard({ group }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.24, delay: index * 0.04 }}
-            className="rounded-[0.65rem] border border-white/10 bg-[#1f1f1f] px-3 py-2 text-[0.82rem] font-semibold uppercase tracking-[0.12em] text-[#aeb2bb]"
+            className="rounded-[0.65rem] border border-white/15 bg-[#202020] px-3 py-2 text-[0.82rem] font-semibold uppercase tracking-[0.12em] text-[#d6d8de]"
           >
             {item}
           </Motion.span>
