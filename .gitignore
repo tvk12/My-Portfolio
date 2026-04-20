@@ -12,6 +12,17 @@ dist
 dist-ssr
 *.local
 
+# Local source assets already copied into public/
+photo.png
+Project Jouney/
+Applied.png
+BrainStrokePrediction.png
+Cloud & MLOps.png
+HealMind App.png
+Neuralyn Workspace.png
+NewsLegitamcy.png
+SpamSmsDetection.png
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

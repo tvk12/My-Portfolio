@@ -1,57 +1,31 @@
-# Vinay Kumar Tanneeru | Professional Portfolio
+# Vinay Kumar Tanneeru Portfolio
 
-A premium, modern portfolio website built with React and Vite, featuring advanced UI/UX design, cinematic animations, and a glassmorphism aesthetic. This site showcases my expertise in Artificial Intelligence, Machine Learning, and Cloud Architecture.
+Modern portfolio website for Vinay Kumar Tanneeru, built with React, Vite, and Tailwind CSS. The site showcases AI/ML engineering work, cloud systems experience, project case studies, and contact information.
 
-## 🚀 Features
+## Features
 
-- **Advanced UI/UX**: Sophisticated dark theme with glassmorphism effects and custom typography (Outfit & Inter).
-- **Cinematic Animations**: Smooth, fluid transitions and micro-animations powered by Framer Motion.
-- **Responsive Design**: Fully optimized for all device sizes, from mobile to desktop.
-- **Dynamic Projects Showcase**: Interactive cards featuring my latest work in NLP, ML, and Data Science.
-- **Professional Summary**: Detailed biography, technical skills, and educational background.
-- **Integrated Contact System**: Custom contact form and direct links to GitHub, LinkedIn, and Email.
+- Responsive portfolio layout inspired by a polished editorial/card-based design system.
+- Hero, about, projects, project journey, skills, and contact pages.
+- Animated skill cards, auto-moving project journey cards, and pixelated profile preview.
+- Working navigation, external project links, resume link, and contact form layout.
+- Lightweight React components with Tailwind utility styling.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- **Frontend**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Deployment**: Optimized for high-performance hosting.
+- React
+- Vite
+- Tailwind CSS
+- Lucide React
 
-## 📁 Key Projects
+## Local Development
 
-- **SPAM SMS DETECTION USING BERT**: achieves 98% global accuracy using PyTorch and FastAPI.
-- **BRAIN STROKE ANALYSIS**: Production-grade ML pipeline with interactive Streamlit risk assessment.
-- **NEWS LEGITIMACY VERIFICATION**: Fake news detection system with modular NLP pipeline and inference API.
+```bash
+npm install
+npm run dev
+```
 
-## 💻 Technical Skills
+Build for production:
 
-- **Languages**: Python, SQL, Java, C
-- **Frameworks/Libraries**: NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch, FastAPI
-- **Cloud**: AWS (EC2, S3, IAM), Cloud Architecture
-- **Tools**: Git, GitHub, Linux, Streamlit
-
-## 🏁 Getting Started
-
-To run this project locally:
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/tvk12/My-Portfolio.git
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-
-## 📫 Contact
-
-Feel free to reach out for collaborations or opportunities:
-- **LinkedIn**: [vinaykumartanneeru](https://www.linkedin.com/in/vinaykumartanneeru/)
-- **GitHub**: [tvk12](https://github.com/repos?q=owner%3A%40me)
-- **Email**: [vinaykumartanneeru@gmail.com](mailto:vinaykumartanneeru@gmail.com)
+```bash
+npm run build
+```
